@@ -92,7 +92,8 @@ Los botones de descarga distinguen la aplicación con el valor del atributo:
 > propio dominio.
 >
 > - Buzón SOL: `https://raw.githubusercontent.com/SoftCax/PublishApps/main/BuzonSOL/BuzonSOL.exe`
-> - FactuCont: `https://raw.githubusercontent.com/SoftCax/PublishApps/main/FactuContDesktop/FactuCont.exe`
+> - FactuCont: `https://raw.githubusercontent.com/SoftCax/PublishApps/main/FactuContDesktop/FactuCont.exe?v=2`
+>   (el `?v=2` fuerza a bajar la versión nueva; súbelo cuando reemplaces el .exe)
 >
 > Cuando publiques los archivos en tu dominio, cambia solo esos valores. Si
 > `descargaFactuCont` queda vacío, sus botones vuelven a pedir el instalador por

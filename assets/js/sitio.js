@@ -15,7 +15,7 @@ const CONFIG = {
   // Enlace directo al instalador de FactuCont.
   // Mientras esté vacío, los botones de descarga de FactuCont abren WhatsApp
   // para solicitar el instalador.
-  descargaFactuCont: "https://raw.githubusercontent.com/SoftCax/PublishApps/main/FactuContDesktop/FactuCont.exe",
+  descargaFactuCont: "https://raw.githubusercontent.com/SoftCax/PublishApps/main/FactuContDesktop/FactuCont.exe?v=2",
   // Web App de licencias para Buzón SOL y FactuCont. El script decide el
   // producto por el campo "aplicativo" (columna APP de la hoja).
   // Mientras esté vacía, el formulario abre el Google Form con los datos ya cargados.
