@@ -12,9 +12,16 @@ const CONFIG = {
   // Enlace directo al instalador de Buzón SOL.
   // Cámbialo cuando publiques el instalador en tu propio dominio.
   descarga: "https://raw.githubusercontent.com/SoftCax/PublishApps/main/BuzonSOL/BuzonSOL.exe",
-  // URL del Web App de Google Apps Script que guarda las solicitudes en tu hoja.
+  // Enlace directo al instalador de FactuCont.
+  // Mientras esté vacío, los botones de descarga de FactuCont abren WhatsApp
+  // para solicitar el instalador.
+  descargaFactuCont: "https://raw.githubusercontent.com/SoftCax/PublishApps/main/FactuContDesktop/FactuCont.exe",
+  // Web App de licencias para Buzón SOL y FactuCont. El script decide el
+  // producto por el campo "aplicativo" (columna APP de la hoja).
   // Mientras esté vacía, el formulario abre el Google Form con los datos ya cargados.
-  formulario: "https://script.google.com/macros/s/AKfycbwA1D67CouEq3VnISJy4Upx6o3C_6JFA4AEcjlxzEcSWm2EsjNSPrfXj_FKcljNj52hAg/exec",
+  formulario: "https://script.google.com/macros/s/AKfycbyH38AXnMLypWqrqQ_21Z9nPuBBd6hI-Hf9_1Z6p7S7XR6tqZBeEFSZ7XwZHSqAjupLmA/exec",
+  // Opcional: Web App aparte solo para FactuCont. Vacío = usa el general.
+  formularioFactuCont: "",
   // Campos del Google Form, para abrirlo rellenado si no hay Apps Script.
   formGoogle: "https://docs.google.com/forms/d/e/1FAIpQLSe6lrPUCJOmq6paTJl__E_Mx05GDbWR8gKUkkGlb06F-YiaTA/viewform",
   formCampos: {
@@ -88,7 +95,7 @@ function iniciarMenu() {
 /* ------------------------------------------------------------- Enlaces dinámicos */
 
 function iniciarWhatsApp() {
-  const generico = "Hola, quiero información sobre Buzón SOL.";
+  const generico = "Hola, quiero información sobre las aplicaciones.";
 
   $$("[data-wa]").forEach((el) => {
     const mensaje = el.getAttribute("data-wa") || generico;
@@ -103,7 +110,24 @@ function iniciarWhatsApp() {
   });
 
   $$("[data-descarga]").forEach((el) => {
-    el.setAttribute("href", CONFIG.descarga);
+    const app = el.getAttribute("data-descarga");
+    const esFactuCont = app === "factucont";
+    const url = esFactuCont ? CONFIG.descargaFactuCont : CONFIG.descarga;
+
+    if (url) {
+      el.setAttribute("href", url);
+      el.setAttribute("rel", "noopener");
+      return;
+    }
+
+    // Sin instalador publicado: se pide por WhatsApp.
+    el.setAttribute(
+      "href",
+      enlaceWhatsApp(esFactuCont
+        ? "Hola, quiero el instalador de FactuCont."
+        : "Hola, quiero el instalador de Buzón SOL.")
+    );
+    el.setAttribute("target", "_blank");
     el.setAttribute("rel", "noopener");
   });
 
@@ -131,6 +155,9 @@ function iniciarLicencia() {
   const aviso = $("#aviso-licencia");
   const boton = $("#btn-licencia");
   const exito = $("#exito-licencia");
+  // Cada aplicación puede tener su propio Web App; si no, se usa el general.
+  const endpoint =
+    (form.dataset.app === "factucont" && CONFIG.formularioFactuCont) || CONFIG.formulario;
 
   const mostrarAviso = (texto, esError) => {
     if (!aviso) return;
@@ -150,6 +177,13 @@ function iniciarLicencia() {
     const datos = Object.fromEntries(fd.entries());
     datos.situacion = (form.querySelector('input[name="situacion"]:checked') || {}).value || "";
     datos.pagina = location.href;
+    // Permite distinguir desde qué aplicación llega la solicitud.
+    const app = form.dataset.app;
+    if (app) {
+      const url = new URL(location.href);
+      url.searchParams.set("app", app);
+      datos.pagina = url.toString();
+    }
     datos.fecha = new Date().toISOString();
     return datos;
   };
@@ -163,7 +197,7 @@ function iniciarLicencia() {
   };
 
   const enviar = async (datos) => {
-    const respuesta = await fetch(CONFIG.formulario, {
+    const respuesta = await fetch(endpoint, {
       method: "POST",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
       body: JSON.stringify(datos),
@@ -181,7 +215,7 @@ function iniciarLicencia() {
     limpiarAviso();
 
     // Sin Apps Script configurado: seguimos con el Google Form ya rellenado.
-    if (!CONFIG.formulario) {
+    if (!endpoint) {
       abrirGoogle(datos);
       return;
     }
@@ -275,6 +309,82 @@ function iniciarVideo() {
   });
 }
 
+/* ------------------------------------------------------------- Carrusel de portada */
+
+function iniciarCarrusel() {
+  const raiz = $("[data-carrusel]");
+  if (!raiz) return;
+
+  const slides = $$("[data-slide]", raiz);
+  const puntos = $$("[data-ir]", raiz);
+  if (slides.length < 2) return;
+
+  const reducido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let actual = 0;
+  let temporizador = null;
+  let manual = false;
+
+  const detener = () => {
+    if (temporizador) {
+      clearInterval(temporizador);
+      temporizador = null;
+    }
+  };
+
+  const arrancar = () => {
+    if (reducido || manual || temporizador) return;
+    temporizador = setInterval(() => mostrar(actual + 1), 8000);
+  };
+
+  const mostrar = (indice, esManual) => {
+    actual = (indice + slides.length) % slides.length;
+
+    slides.forEach((slide, n) => {
+      const activo = n === actual;
+      slide.classList.toggle("activo", activo);
+      slide.setAttribute("aria-hidden", String(!activo));
+    });
+
+    puntos.forEach((punto, n) => {
+      const activo = n === actual;
+      punto.classList.toggle("activo", activo);
+      punto.setAttribute("aria-current", activo ? "true" : "false");
+    });
+
+    if (esManual) {
+      manual = true;
+      detener();
+    }
+  };
+
+  raiz.classList.add("carrusel--js");
+  mostrar(0, false);
+
+  puntos.forEach((punto) => {
+    punto.addEventListener("click", () => mostrar(Number(punto.dataset.ir), true));
+  });
+
+  $$("[data-paso]", raiz).forEach((boton) => {
+    boton.addEventListener("click", () => mostrar(actual + Number(boton.dataset.paso), true));
+  });
+
+  raiz.addEventListener("mouseenter", detener);
+  raiz.addEventListener("focusin", detener);
+  raiz.addEventListener("mouseleave", () => {
+    if (!raiz.contains(document.activeElement)) arrancar();
+  });
+  raiz.addEventListener("focusout", (e) => {
+    if (!raiz.contains(e.relatedTarget)) arrancar();
+  });
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) detener();
+    else arrancar();
+  });
+
+  arrancar();
+}
+
 /* ------------------------------------------------------------- Varios */
 
 function iniciarVarios() {
@@ -292,6 +402,7 @@ document.addEventListener("DOMContentLoaded", () => {
   iniciarFormulario();
   iniciarLicencia();
   iniciarVideo();
+  iniciarCarrusel();
   iniciarVarios();
 });
 
@@ -302,7 +413,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (document.querySelector(".wa-flotante")) return;
   const enlace = document.createElement("a");
   enlace.className = "wa-flotante";
-  enlace.href = enlaceWhatsApp("Hola, quiero información sobre Buzón SOL.");
+  enlace.href = enlaceWhatsApp("Hola, quiero información sobre las aplicaciones.");
   enlace.target = "_blank";
   enlace.rel = "noopener";
   enlace.setAttribute("aria-label", "Escribir por WhatsApp a Apps Contables");

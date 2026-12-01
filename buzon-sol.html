@@ -112,9 +112,7 @@
     <nav class="nav" id="nav-principal" aria-label="Navegación principal">
       <a href="index.html#apps">Aplicaciones</a>
       <a href="index.html#como-empezar">Cómo empezar</a>
-      <a href="buzon-sol.html#capacitaciones">Capacitaciones</a>
-      <a href="novedades.html">Novedades</a>
-      <a href="index.html#faq">Preguntas</a>
+      <a href="index.html#planes">Planes</a>
       <a href="contacto.html">Contacto</a>
     </nav>
 
@@ -139,21 +137,19 @@
 
 <main id="main">
 
-  <div class="contenedor">
-    <nav class="miga" aria-label="Ruta de navegación">
-      <a href="index.html">Inicio</a>
-      <span aria-hidden="true">/</span>
-      <a href="index.html#apps">Aplicaciones</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">Buzón SOL</span>
-    </nav>
-  </div>
-
-  <section class="hero-app">
+  <section class="hero-app hero-app--oscuro">
     <div class="contenedor">
+      <nav class="miga miga--clara" aria-label="Ruta de navegación">
+        <a href="index.html">Inicio</a>
+        <span aria-hidden="true">/</span>
+        <a href="index.html#apps">Aplicaciones</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Buzón SOL</span>
+      </nav>
+
       <div class="hero-app__in">
         <div>
-          <p class="kicker">Notificaciones de SUNAT</p>
+          <img class="hero-app__logo" src="assets/img/buzon-sol-horizontal-oscuro.png" width="1280" height="356" alt="Buzón SOL" />
           <h1>Deja de entrar empresa por empresa al Buzón SOL</h1>
           <p class="entradilla">
             Buzón SOL revisa todas tus empresas en ciclos configurables, clasifica lo que llega,
@@ -545,49 +541,25 @@
     </div>
   </section>
 
-  <section class="seccion seccion--linea">
+  <section class="seccion seccion--linea" id="novedades">
     <div class="contenedor">
-      <div class="centrado">
-        <p class="kicker">Antes de instalar</p>
-        <h2>Preguntas sobre Buzón SOL</h2>
-      </div>
-      <div class="faq">
-        <details open>
-          <summary>¿Necesito instalar .NET 8 aparte?</summary>
-          <p>No. Si el equipo no tiene el .NET 8 Desktop Runtime, el instalador lo descarga e instala. Puede pedir permisos de administrador.</p>
-        </details>
-        <details>
-          <summary>¿Cuántas empresas puedo registrar?</summary>
-          <p>Depende de tu plan: <strong>Básico 20</strong>, <strong>Estándar 100</strong> y <strong>Plus 200</strong> empresas. La página Llave muestra las empresas permitidas de tu licencia; si llegaste al máximo, puedes eliminar una o solicitar el cambio de plan.</p>
-        </details>
-        <details>
-          <summary>¿Puedo probarlo antes de pagar?</summary>
-          <p>Sí. La licencia de prueba dura <strong>15 días</strong> y corresponde al plan Básico (20 empresas). Se solicita con el <a href="prueba.html">formulario de prueba</a> y se envía al correo que indiques.</p>
-        </details>
-        <details>
-          <summary>¿El precio es por empresa o por PC?</summary>
-          <p>Es un precio <strong>anual por PC</strong>. Cada plan incluye una cantidad máxima de empresas: 20, 100 o 200. Si necesitas más de una PC, se paga una licencia por equipo.</p>
-        </details>
-        <details>
-          <summary>¿Puedo revisar sin esperar el próximo ciclo?</summary>
-          <p>Sí. <em>Ejecutar ahora</em> fuerza un ciclo completo en ese momento; <em>Revisar seleccionadas</em> lo hace solo con las empresas que marques.</p>
-        </details>
-        <details>
-          <summary>¿Con qué correo se envía el resumen?</summary>
-          <p>Con una cuenta de Gmail configurada como remitente. Necesitas una contraseña de aplicación, que requiere verificación en dos pasos. La clave se guarda cifrada y no se vuelve a mostrar.</p>
-        </details>
-        <details>
-          <summary>¿Qué pasa si SUNAT no responde?</summary>
-          <p>La empresa queda como <em>requiere atención</em>, el detalle aparece en Historial y el correo incluye las empresas que no se pudieron consultar con su causa.</p>
-        </details>
-        <details>
-          <summary>Si cierro la ventana, ¿deja de revisar?</summary>
-          <p>No. El aplicativo se queda en la bandeja del sistema y sigue trabajando. Solo se detiene con <em>Salir</em> o con <em>Detener motor</em>.</p>
-        </details>
-        <details>
-          <summary>¿Qué pasa cuando vence la licencia?</summary>
-          <p>Cuando quedan 4 días o menos, el aplicativo abre en Llave una vez al día con el aviso. Al llegar a 0 se bloquea, detiene el motor y solo deja la página Llave para renovar.</p>
-        </details>
+      <div class="dos-columnas">
+        <div>
+          <p class="kicker">Novedades</p>
+          <h2>Notas para usar mejor Buzón SOL</h2>
+          <p class="entradilla">
+            Casos concretos del aplicativo: qué revisar en el Buzón, dónde quedan
+            los adjuntos y cómo detectar una credencial vencida a tiempo.
+          </p>
+          <a class="enlace-flecha" href="novedades-buzon.html">Ver todas las notas
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+        </div>
+        <ul class="lista-enlaces">
+          <li><a href="novedad-revisar-buzon.html">Qué revisar en el Buzón antes de que venza un plazo <span>24 oct 2026</span></a></li>
+          <li><a href="novedad-adjuntos.html">Dónde quedan los adjuntos y cómo respaldarlos <span>12 oct 2026</span></a></li>
+          <li><a href="novedad-credenciales.html">La clave SOL vencida que nadie nota <span>30 set 2026</span></a></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -633,8 +605,8 @@
         <h2 class="pie__titulo">Aplicaciones</h2>
         <ul>
           <li><a href="buzon-sol.html">Buzón SOL</a></li>
+          <li><a href="factucont.html">FactuCont</a></li>
           <li><a href="sire-cpe.html">SIRE y CPE · próximamente</a></li>
-          <li><a href="facturacion-electronica.html">Facturación · próximamente</a></li>
         </ul>
       </div>
 
@@ -643,9 +615,10 @@
         <ul>
           <li><a href="index.html#como-empezar">Cómo empezar</a></li>
           <li><a href="index.html#planes">Planes y precios</a></li>
-          <li><a href="buzon-sol.html#capacitaciones">Capacitaciones</a></li>
-          <li><a href="novedades.html">Novedades</a></li>
-          <li><a href="index.html#faq">Preguntas frecuentes</a></li>
+          <li><a href="buzon-sol.html#capacitaciones">Capacitaciones Buzón SOL</a></li>
+          <li><a href="factucont.html#capacitaciones">Guía de FactuCont</a></li>
+          <li><a href="novedades-buzon.html">Novedades Buzón SOL</a></li>
+          <li><a href="novedades-factucont.html">Novedades FactuCont</a></li>
         </ul>
       </div>
 

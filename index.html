@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Buzón SOL: revisa SUNAT de todas tus empresas</title>
-<meta name="description" content="Buzón SOL revisa en ciclos configurables las notificaciones de SUNAT de todas tus empresas, clasifica lo importante, descarga los adjuntos y te envía un resumen por correo. Prueba 15 días gratis." />
+<title>Buzón SOL y FactuCont · Apps Contables para el Perú</title>
+<meta name="description" content="Buzón SOL revisa las notificaciones de SUNAT de todas tus empresas. FactuCont emite, firma y envía facturas, boletas y notas de crédito. Prueba 15 días gratis." />
 <link rel="canonical" href="https://appscontables.com/" />
 <meta name="theme-color" content="#1b1035" />
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="es_PE" />
-<meta property="og:title" content="Buzón SOL · Apps Contables" />
-<meta property="og:description" content="El Buzón SOL de todas tus empresas, revisado solo. Clasificación, adjuntos y resumen por correo." />
+<meta property="og:title" content="Buzón SOL y FactuCont · Apps Contables" />
+<meta property="og:description" content="Dos aplicaciones de escritorio para contadores: el Buzón SOL de todas tus empresas y la facturación electrónica desde tu PC." />
 <meta property="og:url" content="https://appscontables.com/" />
 
 <meta property="og:image" content="https://appscontables.com/logo-apps-contables/og-image.png" />
@@ -45,7 +45,7 @@
   "name": "Apps Contables",
   "url": "https://appscontables.com/",
   "email": "appscontablesperu@gmail.com",
-  "description": "Aplicaciones de escritorio para contadores del Perú. Buzón SOL revisa las notificaciones de SUNAT de varias empresas.",
+  "description": "Aplicaciones de escritorio para contadores del Perú. Buzón SOL revisa las notificaciones de SUNAT de varias empresas y FactuCont emite comprobantes electrónicos.",
   "areaServed": "PE",
   "contactPoint": {
     "@type": "ContactPoint",
@@ -98,65 +98,41 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@type": "SoftwareApplication",
+  "name": "FactuCont",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "description": "Emite facturas, boletas y notas de crédito, las firma y las envía a SUNAT. Genera el PDF, guarda el CDR y entrega el comprobante por correo o WhatsApp.",
+  "offers": [
     {
-      "@type": "Question",
-      "name": "¿Necesito instalar .NET 8 aparte?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Si el equipo no tiene el .NET 8 Desktop Runtime, el instalador lo descarga e instala. Puede pedir permisos de administrador."
-      }
+      "@type": "Offer",
+      "name": "Plan Básico",
+      "description": "Licencia anual por PC con hasta 5 empresas emisoras.",
+      "price": "150",
+      "priceCurrency": "PEN",
+      "availability": "https://schema.org/InStock",
+      "url": "https://appscontables.com/factucont.html#planes"
     },
     {
-      "@type": "Question",
-      "name": "Windows dice que el editor es desconocido, ¿es seguro?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Es normal: el instalador no está firmado con un certificado de una entidad pública. Puedes continuar con Más información y Ejecutar de todas formas."
-      }
+      "@type": "Offer",
+      "name": "Plan Estándar",
+      "description": "Licencia anual por PC con hasta 10 empresas emisoras.",
+      "price": "200",
+      "priceCurrency": "PEN",
+      "availability": "https://schema.org/InStock",
+      "url": "https://appscontables.com/factucont.html#planes"
     },
     {
-      "@type": "Question",
-      "name": "¿Cuántas empresas puedo registrar?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Depende de tu plan: Básico 20, Estándar 100 y Plus 200. La página Llave muestra las empresas permitidas de tu licencia; si llegaste al máximo, puedes eliminar una o solicitar el cambio de plan."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Hay prueba gratis?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí, 15 días con el plan Básico (20 empresas). Se solicita con un formulario y se envía al correo que indiques."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Dónde se guardan mis datos?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "En tu equipo, dentro de la carpeta del usuario: base de datos, adjuntos, respaldos y registros. No se suben a un servidor nuestro."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué pasa si una empresa tiene la clave SOL incorrecta?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "La empresa queda marcada como requiere atención, el detalle aparece en Historial y el correo de resumen incluye las empresas que no se pudieron consultar y su causa."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Se renueva sola la licencia?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Cuando quedan cuatro días o menos, el aplicativo muestra el aviso de renovación una vez al día. Al llegar a cero se bloquea y solo deja la página Llave."
-      }
+      "@type": "Offer",
+      "name": "Plan Plus",
+      "description": "Licencia anual por PC con hasta 20 empresas emisoras.",
+      "price": "300",
+      "priceCurrency": "PEN",
+      "availability": "https://schema.org/InStock",
+      "url": "https://appscontables.com/factucont.html#planes"
     }
-  ]
+  ],
+  "publisher": { "@type": "Organization", "name": "Apps Contables" }
 }
 </script>
 </head>
@@ -176,9 +152,7 @@
     <nav class="nav" id="nav-principal" aria-label="Navegación principal">
       <a href="index.html#apps" aria-current="page">Aplicaciones</a>
       <a href="index.html#como-empezar">Cómo empezar</a>
-      <a href="buzon-sol.html#capacitaciones">Capacitaciones</a>
-      <a href="novedades.html">Novedades</a>
-      <a href="index.html#faq">Preguntas</a>
+      <a href="index.html#planes">Planes</a>
       <a href="contacto.html">Contacto</a>
     </nav>
 
@@ -191,7 +165,7 @@
           <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
         </svg>
       </button>
-      <a class="btn btn--primary btn--sm" href="buzon-sol.html">Ver Buzón SOL</a>
+      <a class="btn btn--primary btn--sm" href="#apps">Ver aplicaciones</a>
       <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir menú">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
           <path d="M4 7h16M4 12h16M4 17h16" />
@@ -205,92 +179,218 @@
 
   <!-- ============================================================ HERO -->
   <section class="hero">
-    <div class="contenedor hero__in">
-      <div>
-        <p class="etiqueta-hero"><b></b> Windows 10 y 11 · Un solo instalador</p>
-        <h1>El Buzón SOL de todas tus empresas, <em>revisado solo</em>.</h1>
-        <p class="hero__texto">
-          Buzón SOL entra a SUNAT por ti en ciclos configurables, clasifica las notificaciones
-          que importan, descarga los adjuntos y te manda un resumen por correo.
-          Tú solo abres lo urgente.
-        </p>
-        <div class="hero__acciones">
-          <a class="btn btn--primary" href="#" data-descarga>
-            Descargar Buzón SOL
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 11l4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" /></svg>
-          </a>
-          <a class="btn btn--light" href="prueba.html">Probar 15 días gratis</a>
-        </div>
-        <div class="hero__sellos">
-          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Tus datos en tu PC</span>
-          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Licencia por PC</span>
-          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Se actualiza sola</span>
-          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> 15 días de prueba</span>
-        </div>
-      </div>
+    <div class="contenedor">
+      <div class="carrusel" data-carrusel aria-roledescription="carrusel" aria-label="Aplicaciones de Apps Contables">
+        <div class="carrusel__pista">
 
-      <div class="movil" aria-hidden="true">
-        <div class="movil__pantalla">
-          <div class="movil__barra"><span>9:41</span><span><i></i><i></i><i></i><i></i></span></div>
+          <article class="carrusel__slide activo" data-slide aria-hidden="false">
+            <div class="hero__in">
+              <div>
+                <p class="etiqueta-hero"><b></b> Windows 10 y 11 · Aplicación de escritorio</p>
+                <h1>El Buzón SOL de todas tus empresas, <em>revisado solo</em>.</h1>
+                <p class="hero__texto">
+                  Buzón SOL entra a SUNAT por ti en ciclos configurables, clasifica las notificaciones
+                  que importan, descarga los adjuntos y te manda un resumen por correo.
+                  Tú solo abres lo urgente.
+                </p>
+                <div class="hero__acciones">
+                  <a class="btn btn--primary" href="#" data-descarga>
+                    Descargar Buzón SOL
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 11l4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" /></svg>
+                  </a>
+                  <a class="btn btn--light" href="prueba.html">Probar 15 días gratis</a>
+                </div>
+                <div class="hero__sellos">
+                  <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Tus datos en tu PC</span>
+                  <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Licencia por PC</span>
+                  <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Se actualiza sola</span>
+                  <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> 15 días de prueba</span>
+                </div>
+              </div>
 
-          <div class="correo">
-            <div class="correo__cab">
-              <img class="correo__logo" src="assets/img/buzon-sol-icono-128.png" srcset="assets/img/buzon-sol-icono-128.png 1x, assets/img/buzon-sol-icono-256.png 2x" width="36" height="36" alt="" />
-              <div class="correo__marca">
-                <strong>Buzón SOL</strong>
-                <span>by Apps Contables</span>
+              <div class="movil" aria-hidden="true">
+                <div class="movil__pantalla">
+                  <div class="movil__barra"><span>9:41</span><span><i></i><i></i><i></i><i></i></span></div>
+
+                  <div class="correo">
+                    <div class="correo__cab">
+                      <img class="correo__logo" src="assets/img/buzon-sol-icono-128.png" srcset="assets/img/buzon-sol-icono-128.png 1x, assets/img/buzon-sol-icono-256.png 2x" width="36" height="36" alt="" />
+                      <div class="correo__marca">
+                        <strong>Buzón SOL</strong>
+                        <span>by Apps Contables</span>
+                      </div>
+                    </div>
+
+                    <p class="correo__fecha">Resumen de mensajes · 27 oct 2026, 12:21</p>
+
+                    <div class="correo__cuerpo">
+                      <p class="correo__titulo">Resumen del Buzón SOL</p>
+                      <p class="correo__intro">Se encontraron <strong>15 mensajes nuevos</strong> en 4 empresas.</p>
+
+                      <div class="correo__kpis">
+                        <div class="correo__kpi correo__kpi--ok"><span>Empresas</span><b>4</b></div>
+                        <div class="correo__kpi correo__kpi--info"><span>Mensajes</span><b>15</b></div>
+                        <div class="correo__kpi correo__kpi--alerta"><span>Críticos</span><b>2</b></div>
+                      </div>
+
+                      <div class="correo__empresa">
+                        <strong>COMERCIAL ANDINA S.A.C.</strong>
+                        <span>RUC 20601234567 · 3 mensajes</span>
+                      </div>
+                      <div class="correo__msg">
+                        <p class="correo__meta">27/10 08:44 · Mensaje <i class="correo__chip">Normal</i></p>
+                        <p class="correo__asunto">Numeración de DUA (118-2026-10-537518)</p>
+                        <p class="correo__cat">Categoría: Sin clasificar</p>
+                      </div>
+                      <div class="correo__msg">
+                        <p class="correo__meta">27/10 06:50 · Mensaje <i class="correo__chip">Normal</i></p>
+                        <p class="correo__asunto">Aviso para el trámite de despacho de sus mercancías</p>
+                        <p class="correo__cat">Categoría: Sin clasificar</p>
+                      </div>
+
+                      <div class="correo__empresa">
+                        <strong>CENTRO DENTAL SONRISA</strong>
+                        <span>RUC 20547654321 · 1 mensaje</span>
+                      </div>
+                      <div class="correo__msg correo__msg--critico">
+                        <p class="correo__meta">26/10 16:56 · Notificación <i class="correo__chip">Crítico</i></p>
+                        <p class="correo__asunto">Orden de Pago N.º 030-001-5277890</p>
+                        <p class="correo__cat">Categoría: Cobranza</p>
+                      </div>
+
+                      <div class="correo__empresa">
+                        <strong>INVERSIONES DEL PACÍFICO</strong>
+                        <span>RUC 20481234567 · 1 mensaje</span>
+                      </div>
+                      <div class="correo__msg">
+                        <p class="correo__meta">25/10 03:30 · Mensaje <i class="correo__chip">Normal</i></p>
+                        <p class="correo__asunto">Reporte resumen de comprobantes</p>
+                        <p class="correo__cat">Categoría: Comprobantes</p>
+                      </div>
+                    </div>
+
+                    <p class="correo__pie">Se adjunta el reporte en Excel con el detalle.<br />Correo generado automáticamente.</p>
+                  </div>
+                </div>
               </div>
             </div>
+          </article>
 
-            <p class="correo__fecha">Resumen de mensajes · 27 oct 2026, 12:21</p>
-
-            <div class="correo__cuerpo">
-              <p class="correo__titulo">Resumen del Buzón SOL</p>
-              <p class="correo__intro">Se encontraron <strong>15 mensajes nuevos</strong> en 4 empresas.</p>
-
-              <div class="correo__kpis">
-                <div class="correo__kpi correo__kpi--ok"><span>Empresas</span><b>4</b></div>
-                <div class="correo__kpi correo__kpi--info"><span>Mensajes</span><b>15</b></div>
-                <div class="correo__kpi correo__kpi--alerta"><span>Críticos</span><b>2</b></div>
-              </div>
-
-              <div class="correo__empresa">
-                <strong>COMERCIAL ANDINA S.A.C.</strong>
-                <span>RUC 20601234567 · 3 mensajes</span>
-              </div>
-              <div class="correo__msg">
-                <p class="correo__meta">27/10 08:44 · Mensaje <i class="correo__chip">Normal</i></p>
-                <p class="correo__asunto">Numeración de DUA (118-2026-10-537518)</p>
-                <p class="correo__cat">Categoría: Sin clasificar</p>
-              </div>
-              <div class="correo__msg">
-                <p class="correo__meta">27/10 06:50 · Mensaje <i class="correo__chip">Normal</i></p>
-                <p class="correo__asunto">Aviso para el trámite de despacho de sus mercancías</p>
-                <p class="correo__cat">Categoría: Sin clasificar</p>
-              </div>
-
-              <div class="correo__empresa">
-                <strong>CENTRO DENTAL SONRISA</strong>
-                <span>RUC 20547654321 · 1 mensaje</span>
-              </div>
-              <div class="correo__msg correo__msg--critico">
-                <p class="correo__meta">26/10 16:56 · Notificación <i class="correo__chip">Crítico</i></p>
-                <p class="correo__asunto">Orden de Pago N.º 030-001-5277890</p>
-                <p class="correo__cat">Categoría: Cobranza</p>
+          <article class="carrusel__slide" data-slide aria-hidden="true">
+            <div class="hero__in">
+              <div>
+                <p class="etiqueta-hero"><b></b> Windows 10 y 11 · Facturación electrónica</p>
+                <h1>Factura, firma y envía a SUNAT <em>desde tu PC</em>.</h1>
+                <p class="hero__texto">
+                  FactuCont emite facturas, boletas y notas de crédito con UBL 2.1,
+                  firma digital y envío a SUNAT. Genera el PDF con tu logo, guarda el CDR
+                  y entrega el comprobante por correo o WhatsApp.
+                </p>
+                <div class="hero__acciones">
+                  <a class="btn btn--primary" href="#" data-descarga="factucont">
+                    Descargar FactuCont
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 11l4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" /></svg>
+                  </a>
+                  <a class="btn btn--light" href="prueba-factucont.html">Probar 15 días gratis</a>
+                </div>
+                <div class="hero__sellos">
+                  <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Tus comprobantes en tu PC</span>
+                  <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> XML, CDR y PDF</span>
+                  <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Licencia por PC</span>
+                  <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> 15 días de prueba</span>
+                </div>
               </div>
 
-              <div class="correo__empresa">
-                <strong>INVERSIONES DEL PACÍFICO</strong>
-                <span>RUC 20481234567 · 1 mensaje</span>
-              </div>
-              <div class="correo__msg">
-                <p class="correo__meta">25/10 03:30 · Mensaje <i class="correo__chip">Normal</i></p>
-                <p class="correo__asunto">Reporte resumen de comprobantes</p>
-                <p class="correo__cat">Categoría: Comprobantes</p>
+              <div class="wa-demo" aria-hidden="true">
+                <div class="wa-demo__marco">
+                  <div class="wa-demo__pantalla">
+                    <div class="wa-demo__barra">
+                      <span>9:41</span>
+                      <span class="wa-demo__barra-iconos">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M2 17h3v-5H2v5Zm5 0h3V9H7v8Zm5 0h3V6h-3v11Zm5 0h3V3h-3v14Z"/></svg>
+                        <svg width="13" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4a14 14 0 0 1 9.5 3.7l-1.4 1.5A12 12 0 0 0 12 6a12 12 0 0 0-8.1 3.2L2.5 7.7A14 14 0 0 1 12 4Zm0 4a10 10 0 0 1 6.9 2.7l-1.5 1.5A8 8 0 0 0 12 10a8 8 0 0 0-5.4 2.2l-1.5-1.5A10 10 0 0 1 12 8Zm0 4a6 6 0 0 1 4.2 1.7L12 18l-4.2-4.3A6 6 0 0 1 12 12Z"/></svg>
+                        <svg width="16" height="12" viewBox="0 0 28 14" fill="none"><rect x="1" y="1" width="21" height="12" rx="3" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="3" width="15" height="8" rx="1.5" fill="currentColor"/><path d="M24 5v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                      </span>
+                    </div>
+                    <div class="wa-demo__cab">
+                      <span class="wa-demo__avatar">CA</span>
+                      <div class="wa-demo__contacto">
+                        <strong>Comercial Andina</strong>
+                        <span>en línea</span>
+                      </div>
+                      <svg class="wa-demo__cab-icono" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h11a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H4V5Zm2 2v10h9a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1H6Zm14 .5 4-2.3v11.6l-4-2.3V7.5Z"/></svg>
+                      <svg class="wa-demo__cab-icono" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.4.6 3.7.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A18 18 0 0 1 2 3c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.7.1.4 0 .8-.2 1.1l-2.2 2Z"/></svg>
+                    </div>
+                    <div class="wa-demo__chat">
+                      <p class="wa-demo__cifrado">
+                        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                        Los mensajes están cifrados de extremo a extremo
+                      </p>
+                      <span class="wa-demo__fecha">HOY</span>
+                      <div class="wa-demo__burbuja">
+                        <p>Hola, Ana. Te envío tu factura electrónica y los archivos para tu contabilidad.</p>
+                        <div class="wa-demo__archivos">
+                          <div class="wa-demo__archivo">
+                            <span class="wa-demo__archivo-tipo wa-demo__archivo-tipo--pdf">PDF</span>
+                            <div class="wa-demo__archivo-datos">
+                              <strong>F001-00001234.pdf</strong>
+                              <span>Factura · 2 páginas · S/ 1 180,00</span>
+                            </div>
+                            <svg class="wa-demo__archivo-bajar" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M8 11l4 4 4-4M5 20h14"/></svg>
+                          </div>
+                          <div class="wa-demo__archivo">
+                            <span class="wa-demo__archivo-tipo wa-demo__archivo-tipo--xml">XML</span>
+                            <div class="wa-demo__archivo-datos">
+                              <strong>20601234567-01-F001-00001234.xml</strong>
+                              <span>UBL 2.1 · 4 KB</span>
+                            </div>
+                            <svg class="wa-demo__archivo-bajar" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M8 11l4 4 4-4M5 20h14"/></svg>
+                          </div>
+                          <div class="wa-demo__archivo">
+                            <span class="wa-demo__archivo-tipo wa-demo__archivo-tipo--cdr">CDR</span>
+                            <div class="wa-demo__archivo-datos">
+                              <strong>R-20601234567-01-F001-00001234.xml</strong>
+                              <span>Constancia · aceptado</span>
+                            </div>
+                            <svg class="wa-demo__archivo-bajar" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M8 11l4 4 4-4M5 20h14"/></svg>
+                          </div>
+                        </div>
+                        <div class="wa-demo__meta"><span>9:41</span></div>
+                      </div>
+                      <div class="wa-demo__burbuja wa-demo__burbuja--saliente">
+                        <p>¡Gracias! Ya la recibí.</p>
+                        <div class="wa-demo__meta"><span>9:42</span><svg width="14" height="10" viewBox="0 0 20 14" fill="none" stroke="#53bdeb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7.5 4.5 11 12 3"/><path d="M7 10l2 2L18 3"/></svg></div>
+                      </div>
+                      <div class="wa-demo__sello">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                        Aceptado por SUNAT · CDR 0
+                      </div>
+                    </div>
+                    <div class="wa-demo__input">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5s1.2 2 3.5 2 3.5-2 3.5-2M9 9h.01M15 9h.01"/></svg>
+                      <span>Escribe un mensaje</span>
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V22h2v-3.1A7 7 0 0 0 19 12h-2Z"/></svg>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
+          </article>
 
-            <p class="correo__pie">Se adjunta el reporte en Excel con el detalle.<br />Correo generado automáticamente.</p>
+        </div>
+
+        <div class="carrusel__pie">
+          <div class="carrusel__puntos" role="group" aria-label="Elegir aplicación">
+            <button class="carrusel__punto activo" type="button" data-ir="0" aria-current="true">Buzón SOL</button>
+            <button class="carrusel__punto" type="button" data-ir="1" aria-current="false">FactuCont</button>
+          </div>
+          <div class="carrusel__flechas">
+            <button class="carrusel__flecha" type="button" data-paso="-1" aria-label="Aplicación anterior">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6" /></svg>
+            </button>
+            <button class="carrusel__flecha" type="button" data-paso="1" aria-label="Aplicación siguiente">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
+            </button>
           </div>
         </div>
       </div>
@@ -337,10 +437,10 @@
     <div class="contenedor">
       <div class="centrado">
         <p class="kicker">Aplicaciones</p>
-        <h2>Empieza con Buzón SOL</h2>
+        <h2>Dos aplicaciones, un mismo estudio</h2>
         <p class="entradilla">
-          Hoy está disponible una aplicación. Las otras dos están en preparación:
-          si te interesan, avísanos y te escribimos cuando salgan.
+          Buzón SOL y FactuCont ya están disponibles. SIRE y CPE sigue en preparación:
+          si te interesa, avísanos y te escribimos cuando salga.
         </p>
       </div>
 
@@ -370,6 +470,30 @@
           </div>
         </article>
 
+        <article class="tarjeta-app">
+          <div class="tarjeta-app__top">
+            <div class="tarjeta-app__icono tarjeta-app__icono--logo">
+              <img src="assets/img/factucont-icono-128-cuadrado.png" srcset="assets/img/factucont-icono-128-cuadrado.png 1x, assets/img/factucont-icono-256-cuadrado.png 2x" width="44" height="44" alt="" />
+            </div>
+            <div>
+              <h3>FactuCont</h3>
+              <span class="tarjeta-app__tipo">Facturación electrónica</span>
+            </div>
+          </div>
+          <p>Emite facturas, boletas y notas de crédito, las firma y las envía a SUNAT. PDF, correo y WhatsApp.</p>
+          <ul>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Factura, boleta y nota de crédito</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Firma digital, CDR y PDF</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Clientes y productos desde Excel</li>
+          </ul>
+          <div class="tarjeta-app__pie">
+            <span class="insignia insignia--factu">Disponible para Windows</span>
+            <a class="enlace-flecha" href="factucont.html">Ver detalles
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+          </div>
+        </article>
+
         <article class="tarjeta-app tarjeta-app--proxima">
           <div class="tarjeta-app__top">
             <div class="tarjeta-app__icono">
@@ -393,29 +517,6 @@
           </div>
         </article>
 
-        <article class="tarjeta-app tarjeta-app--proxima">
-          <div class="tarjeta-app__top">
-            <div class="tarjeta-app__icono">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v15H6z" /><path d="M15 2v5h5M9 12h6M9 16h6" /></svg>
-            </div>
-            <div>
-              <h3>Facturación electrónica</h3>
-              <span class="tarjeta-app__tipo">En preparación</span>
-            </div>
-          </div>
-          <p>Emitir facturas, boletas y notas de crédito con envío a SUNAT y PDF al cliente.</p>
-          <ul>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> XML, CDR y PDF</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Resumen diario y notas de baja</li>
-          </ul>
-          <div class="tarjeta-app__pie">
-            <span class="insignia insignia--proxima">Próximamente</span>
-            <a class="enlace-flecha" href="facturacion-electronica.html">Ver avance
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-            </a>
-          </div>
-        </article>
-
       </div>
     </div>
   </section>
@@ -425,26 +526,26 @@
     <div class="contenedor">
       <div class="centrado">
         <p class="kicker">Cómo empezar</p>
-        <h2>Instalas, activas y dejas que trabaje</h2>
-        <p class="entradilla">Sin servidores ni configuraciones raras. Todo ocurre en tu equipo.</p>
+        <h2>Instalas, activas y empiezas a trabajar</h2>
+        <p class="entradilla">Dos aplicaciones, la misma forma de empezar. Todo ocurre en tu equipo.</p>
       </div>
 
       <ol class="pasos">
         <li class="paso">
           <h3>Descarga e instala</h3>
-          <p>Windows 10 u 11. Si falta el .NET 8, el instalador lo descarga por ti.</p>
+          <p>Windows 10 u 11 y .NET 8 Desktop Runtime.</p>
         </li>
         <li class="paso">
           <h3>Pide tu prueba</h3>
-          <p>15 días gratis con el plan Básico. Se solicita con un formulario corto.</p>
+          <p>15 días gratis con el plan Básico de la aplicación que elijas.</p>
         </li>
         <li class="paso">
           <h3>Elige tu plan</h3>
-          <p>Básico 20 empresas, Estándar 100 o Plus 200. Precio anual por PC.</p>
+          <p>Buzón SOL por cantidad de empresas. FactuCont por empresas emisoras. Precio anual por PC.</p>
         </li>
         <li class="paso">
-          <h3>Activa y agrega empresas</h3>
-          <p>Pega la licencia, registra tus RUC y pulsa Iniciar motor. Listo.</p>
+          <h3>Activa y configura</h3>
+          <p>Pega la licencia. En Buzón SOL agregas tus RUC; en FactuCont, tu empresa, certificado y series.</p>
         </li>
       </ol>
     </div>
@@ -455,165 +556,125 @@
     <div class="contenedor">
       <div class="centrado">
         <p class="kicker">Planes</p>
-        <h2>Precio anual por PC, según tus empresas</h2>
+        <h2>Un precio anual por PC, sin sorpresas</h2>
         <p class="entradilla">
-          Todos los planes incluyen instalador, actualizaciones y soporte por WhatsApp.
-          Empieza con 15 días de prueba del plan Básico.
+          Elige la aplicación y el plan según cuántas empresas registres. Todos incluyen
+          instalador, actualizaciones y soporte por WhatsApp. En FactuCont los tres planes
+          tienen las mismas funciones: solo cambia la cantidad de empresas emisoras.
         </p>
       </div>
 
-      <div class="rejilla-planes">
-
-        <article class="plan">
-          <h3 class="plan__nombre">Básico</h3>
-          <p class="plan__para">Para contadores independientes y estudios pequeños.</p>
-          <p class="plan__precio">S/ 150 <span>/ PC al año</span></p>
-          <p class="plan__empresas">Hasta 20 empresas</p>
-          <ul>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> 15 días de prueba gratis</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Instalador y actualizaciones</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Soporte por WhatsApp</li>
-          </ul>
-          <a class="btn btn--ghost btn--bloque" href="prueba.html">Probar gratis</a>
-        </article>
-
-        <article class="plan plan--destacado">
-          <span class="plan__cinta">Más solicitado</span>
-          <h3 class="plan__nombre">Estándar</h3>
-          <p class="plan__para">El plan que eligen la mayoría de estudios con cartera mediana.</p>
-          <p class="plan__precio">S/ 250 <span>/ PC al año</span></p>
-          <p class="plan__empresas">Hasta 100 empresas</p>
-          <ul>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Todo lo del plan Básico</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> 100 empresas en una PC</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Soporte prioritario</li>
-          </ul>
-          <a class="btn btn--primary btn--bloque" href="#" data-wa="Hola, quiero el plan Estándar de Buzón SOL (S/ 250, hasta 100 empresas).">Pedir el Estándar</a>
-        </article>
-
-        <article class="plan">
-          <h3 class="plan__nombre">Plus</h3>
-          <p class="plan__para">Para carteras grandes y equipos con muchos clientes.</p>
-          <p class="plan__precio">S/ 300 <span>/ PC al año</span></p>
-          <p class="plan__empresas">Hasta 200 empresas</p>
-          <ul>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Todo lo del plan Estándar</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> 200 empresas en una PC</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Soporte prioritario</li>
-          </ul>
-          <a class="btn btn--ghost btn--bloque" href="#" data-wa="Hola, quiero el plan Plus de Buzón SOL (S/ 300, hasta 200 empresas).">Pedir el Plus</a>
-        </article>
-
-      </div>
-
-      <p class="centrado" style="font-size:.82rem;color:var(--mut);margin-top:22px">
-        Precios en soles peruanos, por PC y por año. ¿Quieres ver el detalle de cada plan?
-        <a href="buzon-sol.html#planes">Compáralos aquí</a>.
-      </p>
-    </div>
-  </section>
-
-  <!-- ============================================================ NOVEDADES -->
-  <section class="seccion seccion--linea" id="novedades">
-    <div class="contenedor">
-      <div style="display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px">
-        <div>
-          <p class="kicker">Novedades</p>
-          <h2 style="margin-bottom:0">Notas para usar mejor el Buzón SOL</h2>
+      <fieldset class="selector-planes">
+        <legend class="sr-only">Elige la aplicación para ver sus planes</legend>
+        <input class="selector-planes__radio" type="radio" name="planes-app" id="planes-buzon" checked />
+        <input class="selector-planes__radio" type="radio" name="planes-app" id="planes-factu" />
+        <div class="selector-planes__control">
+          <label for="planes-buzon">Buzón SOL</label>
+          <label for="planes-factu">FactuCont</label>
         </div>
-        <a class="enlace-flecha" href="novedades.html">Ver todas
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-        </a>
-      </div>
 
-      <div class="rejilla-notas">
-        <article class="nota">
-          <div class="nota__cinta" data-tema="Buzón SOL"></div>
-          <div class="nota__cuerpo">
-            <p class="nota__fecha"><time datetime="2026-10-24">24 de octubre de 2026</time> · 4 min</p>
-            <h3><a href="novedad-revisar-buzon.html">Qué revisar en el Buzón SOL antes de que venza un plazo</a></h3>
-            <p>Tres tipos de mensaje que no conviene dejar para el último día y cómo detectarlos a tiempo.</p>
-            <div class="nota__pie">
-              <a class="enlace-flecha" href="novedad-revisar-buzon.html">Leer nota
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-              </a>
-            </div>
+        <div class="selector-planes__panel selector-planes__panel--buzon">
+          <div class="rejilla-planes">
+
+            <article class="plan">
+              <h3 class="plan__nombre">Básico</h3>
+              <p class="plan__para">Para contadores independientes y estudios pequeños.</p>
+              <p class="plan__precio">S/ 150 <span>/ PC al año</span></p>
+              <p class="plan__empresas">Hasta 20 empresas</p>
+              <ul>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> 15 días de prueba gratis</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Instalador y actualizaciones</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Soporte por WhatsApp</li>
+              </ul>
+              <a class="btn btn--ghost btn--bloque" href="prueba.html">Probar gratis</a>
+            </article>
+
+            <article class="plan plan--destacado">
+              <span class="plan__cinta">Más solicitado</span>
+              <h3 class="plan__nombre">Estándar</h3>
+              <p class="plan__para">El plan que eligen la mayoría de estudios con cartera mediana.</p>
+              <p class="plan__precio">S/ 250 <span>/ PC al año</span></p>
+              <p class="plan__empresas">Hasta 100 empresas</p>
+              <ul>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Todo lo del plan Básico</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> 100 empresas en una PC</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Soporte prioritario</li>
+              </ul>
+              <a class="btn btn--primary btn--bloque" href="#" data-wa="Hola, quiero el plan Estándar de Buzón SOL (S/ 250, hasta 100 empresas).">Pedir el Estándar</a>
+            </article>
+
+            <article class="plan">
+              <h3 class="plan__nombre">Plus</h3>
+              <p class="plan__para">Para carteras grandes y equipos con muchos clientes.</p>
+              <p class="plan__precio">S/ 300 <span>/ PC al año</span></p>
+              <p class="plan__empresas">Hasta 200 empresas</p>
+              <ul>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Todo lo del plan Estándar</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> 200 empresas en una PC</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Soporte prioritario</li>
+              </ul>
+              <a class="btn btn--ghost btn--bloque" href="#" data-wa="Hola, quiero el plan Plus de Buzón SOL (S/ 300, hasta 200 empresas).">Pedir el Plus</a>
+            </article>
+
           </div>
-        </article>
+        </div>
 
-        <article class="nota">
-          <div class="nota__cinta" data-tema="Adjuntos"></div>
-          <div class="nota__cuerpo">
-            <p class="nota__fecha"><time datetime="2026-10-12">12 de octubre de 2026</time> · 3 min</p>
-            <h3><a href="novedad-adjuntos.html">Dónde quedan los adjuntos y cómo respaldarlos</a></h3>
-            <p>La carpeta local, los respaldos automáticos y qué copiar si cambias de equipo.</p>
-            <div class="nota__pie">
-              <a class="enlace-flecha" href="novedad-adjuntos.html">Leer nota
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-              </a>
-            </div>
+        <div class="selector-planes__panel selector-planes__panel--factu">
+          <div class="rejilla-planes">
+
+            <article class="plan">
+              <h3 class="plan__nombre">Básico</h3>
+              <p class="plan__para">Para contadores que facturan a pocas empresas.</p>
+              <p class="plan__precio">S/ 150 <span>/ PC al año</span></p>
+              <p class="plan__empresas">Hasta 5 empresas</p>
+              <ul>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> 15 días de prueba gratis</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Factura, boleta y nota de crédito</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> XML, CDR y PDF con tu logo</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Soporte por WhatsApp</li>
+              </ul>
+              <a class="btn btn--ghost btn--bloque" href="prueba-factucont.html">Probar gratis</a>
+            </article>
+
+            <article class="plan plan--destacado">
+              <span class="plan__cinta">Más solicitado</span>
+              <h3 class="plan__nombre">Estándar</h3>
+              <p class="plan__para">Para estudios con una cartera mediana de empresas.</p>
+              <p class="plan__precio">S/ 200 <span>/ PC al año</span></p>
+              <p class="plan__empresas">Hasta 10 empresas</p>
+              <ul>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Todo lo del plan Básico</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> 10 empresas emisoras en una PC</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Mismas funciones, más empresas</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Soporte prioritario</li>
+              </ul>
+              <a class="btn btn--primary btn--bloque" href="#" data-wa="Hola, quiero el plan Estándar de FactuCont (S/ 200, hasta 10 empresas).">Pedir el Estándar</a>
+            </article>
+
+            <article class="plan">
+              <h3 class="plan__nombre">Plus</h3>
+              <p class="plan__para">Para estudios que facturan por varias empresas.</p>
+              <p class="plan__precio">S/ 300 <span>/ PC al año</span></p>
+              <p class="plan__empresas">Hasta 20 empresas</p>
+              <ul>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Todo lo del plan Estándar</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> 20 empresas emisoras en una PC</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Mismas funciones, más empresas</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg> Soporte prioritario</li>
+              </ul>
+              <a class="btn btn--ghost btn--bloque" href="#" data-wa="Hola, quiero el plan Plus de FactuCont (S/ 300, hasta 20 empresas).">Pedir el Plus</a>
+            </article>
+
           </div>
-        </article>
+        </div>
 
-        <article class="nota">
-          <div class="nota__cinta" data-tema="Credenciales"></div>
-          <div class="nota__cuerpo">
-            <p class="nota__fecha"><time datetime="2026-09-30">30 de setiembre de 2026</time> · 4 min</p>
-            <h3><a href="novedad-credenciales.html">La clave SOL vencida que nadie nota hasta que falla</a></h3>
-            <p>Cómo distinguir un problema de credenciales de una caída de SUNAT, sin adivinar.</p>
-            <div class="nota__pie">
-              <a class="enlace-flecha" href="novedad-credenciales.html">Leer nota
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-              </a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================ FAQ -->
-  <section class="seccion seccion--linea" id="faq">
-    <div class="contenedor">
-      <div class="centrado">
-        <p class="kicker">Preguntas frecuentes</p>
-        <h2>Lo que preguntan antes de instalarlo</h2>
-      </div>
-
-      <div class="faq">
-        <details open>
-          <summary>¿Necesito instalar .NET 8 aparte?</summary>
-          <p>No. Si el equipo no tiene el .NET 8 Desktop Runtime, el instalador lo descarga e instala. Puede pedir permisos de administrador.</p>
-        </details>
-        <details>
-          <summary>Windows dice que el editor es desconocido, ¿es seguro?</summary>
-          <p>Es normal: el instalador no está firmado con un certificado de una entidad pública. Puedes continuar con <em>Más información → Ejecutar de todas formas</em>. Si prefieres, escríbenos y te acompañamos en la instalación.</p>
-        </details>
-        <details>
-          <summary>¿Cuántas empresas puedo registrar?</summary>
-          <p>Depende de tu plan: <strong>Básico 20</strong>, <strong>Estándar 100</strong> y <strong>Plus 200</strong>. La página Llave muestra las empresas permitidas de tu licencia; si llegaste al máximo, puedes eliminar una o pedirnos el cambio de plan.</p>
-        </details>
-        <details>
-          <summary>¿Hay prueba gratis?</summary>
-          <p>Sí: <strong>15 días</strong> con el plan Básico (20 empresas). Se solicita con un formulario y se envía al correo que indiques. No necesitas pagar para probarlo.</p>
-        </details>
-        <details>
-          <summary>¿Dónde se guardan mis datos?</summary>
-          <p>En tu equipo, en la carpeta del usuario: base de datos, adjuntos, respaldos y registros. No se suben a un servidor nuestro.</p>
-        </details>
-        <details>
-          <summary>¿Qué pasa si una empresa tiene la clave SOL mal?</summary>
-          <p>Queda marcada como <strong>requiere atención</strong>, el detalle aparece en Historial y el correo de resumen incluye las empresas que no se pudieron consultar y su causa.</p>
-        </details>
-        <details>
-          <summary>¿Cada cuánto revisa el Buzón?</summary>
-          <p>Los ciclos son configurables; por defecto, cada 4 horas. El intervalo se cambia en Configuración y también puedes forzar uno con <em>Ejecutar ahora</em>.</p>
-        </details>
-        <details>
-          <summary>¿Es un servicio en la nube?</summary>
-          <p>No: es una aplicación de escritorio. Solo usa internet para consultar SUNAT y enviar el correo de resumen.</p>
-        </details>
-      </div>
+        <p class="centrado nota-planes" style="font-size:.82rem;color:var(--mut);margin-top:22px">
+          Precios en soles peruanos, por PC y por año. La prueba de 15 días corresponde
+          al plan Básico de cada aplicación.
+          <span class="nota-planes__buzon"><a href="buzon-sol.html#planes">Ver los planes de Buzón SOL</a>.</span>
+          <span class="nota-planes__factu"><a href="factucont.html#planes">Ver los planes de FactuCont</a>.</span>
+        </p>
+      </fieldset>
     </div>
   </section>
 
@@ -622,12 +683,12 @@
     <div class="contenedor">
       <div class="bloque-oscuro">
         <div>
-          <h2>Pruébalo con una de tus empresas</h2>
-          <p>Descarga el instalador, mira el código de PC y escríbenos. Te decimos cuántas empresas incluye tu licencia y lo dejamos corriendo el mismo día.</p>
+          <h2>Pruébalas con una de tus empresas</h2>
+          <p>Descarga la aplicación que necesites, mira el código de PC y escríbenos. Te decimos cuántas empresas incluye tu licencia y lo dejamos corriendo el mismo día.</p>
         </div>
         <div class="bloque-oscuro__acciones">
           <a class="btn btn--primary" href="#" data-descarga>Descargar Buzón SOL</a>
-          <a class="btn btn--light" href="#" data-wa="Hola, quiero activar Buzón SOL. Este es mi código de PC: ">Enviar mi código de PC</a>
+          <a class="btn btn--light" href="#" data-descarga="factucont">Descargar FactuCont</a>
           <p class="bloque-oscuro__nota">Windows 10 u 11 · Instalación en minutos</p>
         </div>
       </div>
@@ -659,8 +720,8 @@
         <h2 class="pie__titulo">Aplicaciones</h2>
         <ul>
           <li><a href="buzon-sol.html">Buzón SOL</a></li>
+          <li><a href="factucont.html">FactuCont</a></li>
           <li><a href="sire-cpe.html">SIRE y CPE · próximamente</a></li>
-          <li><a href="facturacion-electronica.html">Facturación · próximamente</a></li>
         </ul>
       </div>
 
@@ -669,9 +730,10 @@
         <ul>
           <li><a href="index.html#como-empezar">Cómo empezar</a></li>
           <li><a href="index.html#planes">Planes y precios</a></li>
-          <li><a href="buzon-sol.html#capacitaciones">Capacitaciones</a></li>
-          <li><a href="novedades.html">Novedades</a></li>
-          <li><a href="index.html#faq">Preguntas frecuentes</a></li>
+          <li><a href="buzon-sol.html#capacitaciones">Capacitaciones Buzón SOL</a></li>
+          <li><a href="factucont.html#capacitaciones">Guía de FactuCont</a></li>
+          <li><a href="novedades-buzon.html">Novedades Buzón SOL</a></li>
+          <li><a href="novedades-factucont.html">Novedades FactuCont</a></li>
         </ul>
       </div>
 
